@@ -1,5 +1,5 @@
 {
-  "name": "square-mcp-server",
+  "name": "@iflow-mcp/square-mcp-server",
   "version": "0.1.2",
   "description": "MCP Server for Square API",
   "license": "APACHE-2.0",
